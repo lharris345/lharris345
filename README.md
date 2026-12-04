@@ -12,7 +12,7 @@ CAD: Shapr3D, SolidWorks | Fabrication: Bambu Lab FDM printers, PLA and PETG | S
 
 ## Using my work
 
-These designs were created by me. Any use of the files in this repository, including adaptation or redistribution in whole or in part, requires full academic credit to both the author and the laboratory (if applicable, see repository README.md for specifics). This applies to publications, presentations, theses, posters and derivative designs. These designs may NOT be used for commercial use.
+These designs were created by me. Any use of the files in my repositories, including adaptation or redistribution in whole or in part, requires full academic credit to both the author and the laboratory (if applicable, see repository README.md for specifics). This applies to publications, presentations, theses, posters and derivative designs. These designs may NOT be used for commercial use.
 
 ## Contact
 
